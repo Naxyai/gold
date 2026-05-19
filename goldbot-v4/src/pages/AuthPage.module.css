@@ -1,0 +1,23 @@
+.root{min-height:100vh;display:flex;align-items:center;justify-content:center;background:var(--bg0);position:relative;overflow:hidden}
+.bg{position:absolute;inset:0;pointer-events:none}
+.orb1{position:absolute;top:-10%;left:-5%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(245,200,66,.07) 0%,transparent 70%)}
+.orb2{position:absolute;bottom:-15%;right:-10%;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(24,216,122,.05) 0%,transparent 70%)}
+.orb3{position:absolute;top:40%;left:50%;width:300px;height:300px;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(77,159,255,.04) 0%,transparent 70%)}
+.card{position:relative;z-index:1;width:100%;max-width:420px;background:var(--bg2);border:1px solid var(--b1);border-radius:var(--r16);padding:36px;animation:fadeIn .4s ease;box-shadow:0 24px 80px rgba(0,0,0,.5)}
+.logo{display:flex;align-items:center;gap:14px;margin-bottom:28px}
+.logoTitle{font-size:18px;font-weight:700;color:var(--t0);letter-spacing:.3px}
+.logoSub{font-size:11px;color:var(--t2);margin-top:2px}
+.tabs{display:flex;background:var(--bg1);border-radius:var(--r8);padding:3px;margin-bottom:24px;border:1px solid var(--b0)}
+.tab{flex:1;padding:8px;background:none;border:none;color:var(--t2);font-size:13px;font-weight:500;border-radius:var(--r6);transition:all .2s;cursor:pointer}
+.tab.active{background:var(--bg4);color:var(--t0);box-shadow:0 1px 4px rgba(0,0,0,.4)}
+.form{display:flex;flex-direction:column;gap:14px}
+.field{display:flex;flex-direction:column;gap:5px}
+.field label{font-size:12px;font-weight:500;color:var(--t1)}
+.error{background:var(--rbg);border:1px solid rgba(255,63,99,.25);color:var(--r);border-radius:var(--r8);padding:10px 12px;font-size:12px}
+.btn{padding:12px;background:linear-gradient(135deg,#c9a030,#f5c842);color:#0a0800;font-size:14px;font-weight:700;border:none;border-radius:var(--r8);cursor:pointer;transition:opacity .15s,transform .1s;margin-top:4px;letter-spacing:.3px}
+.btn:hover:not(:disabled){opacity:.9;transform:translateY(-1px)}
+.btn:disabled{opacity:.5;cursor:not-allowed}
+.spinner{width:16px;height:16px;border:2px solid rgba(0,0,0,.3);border-top-color:#000;border-radius:50%;animation:spin .6s linear infinite;display:inline-block}
+.hint{text-align:center;font-size:12px;color:var(--t2);margin-top:18px}
+.link{background:none;border:none;color:var(--gold);font-size:12px;cursor:pointer;padding:0;text-decoration:underline}
+.disclaimer{text-align:center;font-size:11px;color:var(--t3);margin-top:14px;line-height:1.5}
